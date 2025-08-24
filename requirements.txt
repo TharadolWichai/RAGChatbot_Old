@@ -6,3 +6,6 @@ chromadb
 tiktoken
 python-dotenv
 requests
+# AstraDB dependencies
+cassio
+langchain-astradb
