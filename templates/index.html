@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA System</title>
+</head>
+<body>
+    <h1>ถาม-ตอบ ระบบ QA</h1>
+    <form method="post">
+        <label for="question">ถามคำถาม:</label>
+        <input type="text" id="question" name="question" required>
+        <button type="submit">ถาม</button>
+    </form>
+    {% if question %}
+    <h2>คำถาม: {{ question }}</h2>
+    <h3>คำตอบ: {{ answer }}</h3>
+    {% endif %}
+</body>
+</html>
